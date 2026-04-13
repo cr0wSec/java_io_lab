@@ -1,0 +1,8 @@
+ch/heigvd/api/labio/impl/FileTransformerTest.class
+ch/heigvd/api/labio/impl/FileExplorerTest.class
+ch/heigvd/api/labio/impl/transformers/NoOpCharTransformerTest.class
+ch/heigvd/api/labio/impl/transformers/UpperCaseCharTransformerTest.class
+ch/heigvd/api/labio/impl/ApplicationTest$1.class
+ch/heigvd/api/labio/impl/transformers/CombinedCharTransformerTest.class
+ch/heigvd/api/labio/impl/transformers/LineNumberingCharTransformerTest.class
+ch/heigvd/api/labio/impl/ApplicationTest.class

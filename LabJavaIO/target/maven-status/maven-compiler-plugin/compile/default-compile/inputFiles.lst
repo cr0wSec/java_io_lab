@@ -1,0 +1,10 @@
+/home/zinzin/kDrive/SCHOOL/HEIG/BA3/API/LABS/API-2021-Java-IO/LabJavaIO/src/main/java/ch/heigvd/api/labio/impl/FileTransformer.java
+/home/zinzin/kDrive/SCHOOL/HEIG/BA3/API/LABS/API-2021-Java-IO/LabJavaIO/src/main/java/ch/heigvd/api/labio/quotes/TagsGenerator.java
+/home/zinzin/kDrive/SCHOOL/HEIG/BA3/API/LABS/API-2021-Java-IO/LabJavaIO/src/main/java/ch/heigvd/api/labio/impl/Application.java
+/home/zinzin/kDrive/SCHOOL/HEIG/BA3/API/LABS/API-2021-Java-IO/LabJavaIO/src/main/java/ch/heigvd/api/labio/impl/transformers/LineNumberingCharTransformer.java
+/home/zinzin/kDrive/SCHOOL/HEIG/BA3/API/LABS/API-2021-Java-IO/LabJavaIO/src/main/java/ch/heigvd/api/labio/quotes/Quote.java
+/home/zinzin/kDrive/SCHOOL/HEIG/BA3/API/LABS/API-2021-Java-IO/LabJavaIO/src/main/java/ch/heigvd/api/labio/impl/transformers/NoOpCharTransformer.java
+/home/zinzin/kDrive/SCHOOL/HEIG/BA3/API/LABS/API-2021-Java-IO/LabJavaIO/src/main/java/ch/heigvd/api/labio/impl/transformers/UpperCaseCharTransformer.java
+/home/zinzin/kDrive/SCHOOL/HEIG/BA3/API/LABS/API-2021-Java-IO/LabJavaIO/src/main/java/ch/heigvd/api/labio/quotes/SimpleObjectMapperProvider.java
+/home/zinzin/kDrive/SCHOOL/HEIG/BA3/API/LABS/API-2021-Java-IO/LabJavaIO/src/main/java/ch/heigvd/api/labio/quotes/QuoteClient.java
+/home/zinzin/kDrive/SCHOOL/HEIG/BA3/API/LABS/API-2021-Java-IO/LabJavaIO/src/main/java/ch/heigvd/api/labio/impl/FileExplorer.java

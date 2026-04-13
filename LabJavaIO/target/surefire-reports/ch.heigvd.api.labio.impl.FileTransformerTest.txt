@@ -1,0 +1,16 @@
+-------------------------------------------------------------------------------
+Test set: ch.heigvd.api.labio.impl.FileTransformerTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 1, Errors: 2, Skipped: 0, Time elapsed: 0.029 s <<< FAILURE! - in ch.heigvd.api.labio.impl.FileTransformerTest
+itShouldHandleUnicodeCharacters  Time elapsed: 0.015 s  <<< ERROR!
+java.io.FileNotFoundException: ./workspace/testFileTransformer/firstLevel/otherLevel/unicode.utf8.out (No such file or directory)
+	at ch.heigvd.api.labio.impl.FileTransformerTest.itShouldHandleUnicodeCharacters(FileTransformerTest.java:81)
+
+itShouldCreateAnOutFile  Time elapsed: 0.003 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at ch.heigvd.api.labio.impl.FileTransformerTest.itShouldCreateAnOutFile(FileTransformerTest.java:60)
+
+itShouldApplyTheTwoTransformations  Time elapsed: 0.001 s  <<< ERROR!
+java.io.FileNotFoundException: ./workspace/testFileTransformer/firstLevel/otherLevel/testtransformations.utf8.out (No such file or directory)
+	at ch.heigvd.api.labio.impl.FileTransformerTest.itShouldApplyTheTwoTransformations(FileTransformerTest.java:108)
+

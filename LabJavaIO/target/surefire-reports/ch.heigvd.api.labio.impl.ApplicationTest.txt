@@ -1,0 +1,8 @@
+-------------------------------------------------------------------------------
+Test set: ch.heigvd.api.labio.impl.ApplicationTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 1.521 s <<< FAILURE! - in ch.heigvd.api.labio.impl.ApplicationTest
+ch.heigvd.api.labio.impl.ApplicationTest  Time elapsed: 1.521 s  <<< ERROR!
+java.lang.UnsupportedOperationException: The student has not implemented this method yet.
+	at ch.heigvd.api.labio.impl.ApplicationTest.invokeApplication(ApplicationTest.java:49)
+

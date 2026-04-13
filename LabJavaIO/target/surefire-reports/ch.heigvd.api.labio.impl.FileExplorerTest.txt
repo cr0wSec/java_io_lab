@@ -1,0 +1,20 @@
+-------------------------------------------------------------------------------
+Test set: ch.heigvd.api.labio.impl.FileExplorerTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 0, Errors: 4, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! - in ch.heigvd.api.labio.impl.FileExplorerTest
+itShouldExploreASingleFile  Time elapsed: 0 s  <<< ERROR!
+java.lang.UnsupportedOperationException: The student has not implemented this method yet.
+	at ch.heigvd.api.labio.impl.FileExplorerTest.itShouldExploreASingleFile(FileExplorerTest.java:105)
+
+itShouldWorkWithEmptyDirectory  Time elapsed: 0 s  <<< ERROR!
+java.lang.UnsupportedOperationException: The student has not implemented this method yet.
+	at ch.heigvd.api.labio.impl.FileExplorerTest.itShouldWorkWithEmptyDirectory(FileExplorerTest.java:95)
+
+itShouldExploreADirectoryHierarchy  Time elapsed: 0 s  <<< ERROR!
+java.lang.UnsupportedOperationException: The student has not implemented this method yet.
+	at ch.heigvd.api.labio.impl.FileExplorerTest.itShouldExploreADirectoryHierarchy(FileExplorerTest.java:118)
+
+itShouldWorkWithMissingDirectory  Time elapsed: 0 s  <<< ERROR!
+java.lang.UnsupportedOperationException: The student has not implemented this method yet.
+	at ch.heigvd.api.labio.impl.FileExplorerTest.itShouldWorkWithMissingDirectory(FileExplorerTest.java:87)
+

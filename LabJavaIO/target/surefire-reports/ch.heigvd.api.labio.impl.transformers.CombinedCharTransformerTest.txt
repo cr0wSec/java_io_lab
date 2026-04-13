@@ -1,0 +1,9 @@
+-------------------------------------------------------------------------------
+Test set: ch.heigvd.api.labio.impl.transformers.CombinedCharTransformerTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.001 s <<< FAILURE! - in ch.heigvd.api.labio.impl.transformers.CombinedCharTransformerTest
+itShouldTransformCharacters  Time elapsed: 0.001 s  <<< ERROR!
+java.lang.UnsupportedOperationException: The student has not implemented this method yet.
+	at ch.heigvd.api.labio.impl.transformers.CombinedCharTransformerTest.transform(CombinedCharTransformerTest.java:24)
+	at ch.heigvd.api.labio.impl.transformers.CombinedCharTransformerTest.itShouldTransformCharacters(CombinedCharTransformerTest.java:33)
+

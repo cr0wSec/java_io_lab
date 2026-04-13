@@ -1,0 +1,11 @@
+ch/heigvd/api/labio/impl/Application.class
+ch/heigvd/api/labio/impl/FileExplorer.class
+ch/heigvd/api/labio/impl/transformers/NoOpCharTransformer.class
+ch/heigvd/api/labio/quotes/SimpleObjectMapperProvider.class
+ch/heigvd/api/labio/quotes/QuoteClient.class
+ch/heigvd/api/labio/quotes/Quote.class
+ch/heigvd/api/labio/quotes/TagsGenerator.class
+ch/heigvd/api/labio/impl/transformers/UpperCaseCharTransformer.class
+ch/heigvd/api/labio/impl/FileTransformer.class
+ch/heigvd/api/labio/quotes/Quote$Value.class
+ch/heigvd/api/labio/impl/transformers/LineNumberingCharTransformer.class

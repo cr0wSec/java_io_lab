@@ -1,0 +1,14 @@
+-------------------------------------------------------------------------------
+Test set: ch.heigvd.api.labio.impl.transformers.UpperCaseCharTransformerTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.001 s <<< FAILURE! - in ch.heigvd.api.labio.impl.transformers.UpperCaseCharTransformerTest
+itShouldWorkWithUnicodeCharacters  Time elapsed: 0 s  <<< ERROR!
+java.lang.UnsupportedOperationException: The student has not implemented this method yet.
+	at ch.heigvd.api.labio.impl.transformers.UpperCaseCharTransformerTest.transform(UpperCaseCharTransformerTest.java:23)
+	at ch.heigvd.api.labio.impl.transformers.UpperCaseCharTransformerTest.itShouldWorkWithUnicodeCharacters(UpperCaseCharTransformerTest.java:39)
+
+itShouldTransformCharactersToUppercase  Time elapsed: 0 s  <<< ERROR!
+java.lang.UnsupportedOperationException: The student has not implemented this method yet.
+	at ch.heigvd.api.labio.impl.transformers.UpperCaseCharTransformerTest.transform(UpperCaseCharTransformerTest.java:23)
+	at ch.heigvd.api.labio.impl.transformers.UpperCaseCharTransformerTest.itShouldTransformCharactersToUppercase(UpperCaseCharTransformerTest.java:32)
+

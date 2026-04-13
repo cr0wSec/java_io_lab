@@ -1,0 +1,7 @@
+/home/zinzin/kDrive/SCHOOL/HEIG/BA3/API/LABS/API-2021-Java-IO/LabJavaIO/src/test/java/ch/heigvd/api/labio/impl/FileExplorerTest.java
+/home/zinzin/kDrive/SCHOOL/HEIG/BA3/API/LABS/API-2021-Java-IO/LabJavaIO/src/test/java/ch/heigvd/api/labio/impl/transformers/CombinedCharTransformerTest.java
+/home/zinzin/kDrive/SCHOOL/HEIG/BA3/API/LABS/API-2021-Java-IO/LabJavaIO/src/test/java/ch/heigvd/api/labio/impl/transformers/NoOpCharTransformerTest.java
+/home/zinzin/kDrive/SCHOOL/HEIG/BA3/API/LABS/API-2021-Java-IO/LabJavaIO/src/test/java/ch/heigvd/api/labio/impl/FileTransformerTest.java
+/home/zinzin/kDrive/SCHOOL/HEIG/BA3/API/LABS/API-2021-Java-IO/LabJavaIO/src/test/java/ch/heigvd/api/labio/impl/transformers/LineNumberingCharTransformerTest.java
+/home/zinzin/kDrive/SCHOOL/HEIG/BA3/API/LABS/API-2021-Java-IO/LabJavaIO/src/test/java/ch/heigvd/api/labio/impl/ApplicationTest.java
+/home/zinzin/kDrive/SCHOOL/HEIG/BA3/API/LABS/API-2021-Java-IO/LabJavaIO/src/test/java/ch/heigvd/api/labio/impl/transformers/UpperCaseCharTransformerTest.java

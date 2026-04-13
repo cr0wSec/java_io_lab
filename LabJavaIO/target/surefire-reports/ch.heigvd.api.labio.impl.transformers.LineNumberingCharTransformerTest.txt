@@ -1,0 +1,29 @@
+-------------------------------------------------------------------------------
+Test set: ch.heigvd.api.labio.impl.transformers.LineNumberingCharTransformerTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 5, Skipped: 0, Time elapsed: 0.001 s <<< FAILURE! - in ch.heigvd.api.labio.impl.transformers.LineNumberingCharTransformerTest
+itShouldAddANumberForAnEmptyLine  Time elapsed: 0 s  <<< ERROR!
+java.lang.UnsupportedOperationException: The student has not implemented this method yet.
+	at ch.heigvd.api.labio.impl.transformers.LineNumberingCharTransformerTest.transform(LineNumberingCharTransformerTest.java:23)
+	at ch.heigvd.api.labio.impl.transformers.LineNumberingCharTransformerTest.itShouldAddANumberForAnEmptyLine(LineNumberingCharTransformerTest.java:46)
+
+itShouldWorkWithUnicodeCharacters  Time elapsed: 0 s  <<< ERROR!
+java.lang.UnsupportedOperationException: The student has not implemented this method yet.
+	at ch.heigvd.api.labio.impl.transformers.LineNumberingCharTransformerTest.transform(LineNumberingCharTransformerTest.java:23)
+	at ch.heigvd.api.labio.impl.transformers.LineNumberingCharTransformerTest.itShouldWorkWithUnicodeCharacters(LineNumberingCharTransformerTest.java:60)
+
+itShouldAddNumbersToStringWithTwoLines  Time elapsed: 0 s  <<< ERROR!
+java.lang.UnsupportedOperationException: The student has not implemented this method yet.
+	at ch.heigvd.api.labio.impl.transformers.LineNumberingCharTransformerTest.transform(LineNumberingCharTransformerTest.java:23)
+	at ch.heigvd.api.labio.impl.transformers.LineNumberingCharTransformerTest.itShouldAddNumbersToStringWithTwoLines(LineNumberingCharTransformerTest.java:39)
+
+itShouldRemoveCarriageReturn  Time elapsed: 0 s  <<< ERROR!
+java.lang.UnsupportedOperationException: The student has not implemented this method yet.
+	at ch.heigvd.api.labio.impl.transformers.LineNumberingCharTransformerTest.transform(LineNumberingCharTransformerTest.java:23)
+	at ch.heigvd.api.labio.impl.transformers.LineNumberingCharTransformerTest.itShouldRemoveCarriageReturn(LineNumberingCharTransformerTest.java:53)
+
+itShouldAddANumberToStringWithOneLine  Time elapsed: 0.001 s  <<< ERROR!
+java.lang.UnsupportedOperationException: The student has not implemented this method yet.
+	at ch.heigvd.api.labio.impl.transformers.LineNumberingCharTransformerTest.transform(LineNumberingCharTransformerTest.java:23)
+	at ch.heigvd.api.labio.impl.transformers.LineNumberingCharTransformerTest.itShouldAddANumberToStringWithOneLine(LineNumberingCharTransformerTest.java:32)
+
